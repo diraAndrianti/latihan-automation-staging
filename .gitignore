@@ -1,0 +1,13 @@
+# Rahasia dan konfigurasi lokal
+.env
+.env.*
+!.env.example
+
+# Python
+venv/
+.venv/
+__pycache__/
+.pytest_cache/
+
+# Hasil test
+reports/

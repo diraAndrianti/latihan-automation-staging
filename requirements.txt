@@ -1,0 +1,5 @@
+selenium>=4.20,<5
+pytest>=8
+pytest-rerunfailures>=14
+python-dotenv>=1.0
+requests>=2.31
